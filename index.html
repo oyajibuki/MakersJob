@@ -467,6 +467,7 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 <footer>
 <p>このページはアフィリエイト広告（A8.net経由を想定）を利用した紹介ページです。リンク先のサービス「メーカーズジョブ」の運営は株式会社MyVision（有料職業紹介事業許可番号 13-ユ-314719）です。マンガの登場人物・ストーリーは、製造業の技術職によくある悩みを表現したフィクションであり、実在の利用者の体験談ではありません。年収に関する数値は本文中に条件を併記しています。サービスの最新条件は、申込先の公式フォームでご確認ください。</p>
 <p>参考：メーカーズジョブ申込フォーム（form.makers-job.jp）／ ゲーム「7千万分の1」 <a href="https://oyajibuki.github.io/jobgame/" target="_blank" rel="noopener">oyajibuki.github.io/jobgame</a></p>
+<p>制作：<a href="https://oyajibuki.github.io/" target="_blank" rel="noopener">Asagiri</a></p>
 </footer>
 </main>
 
@@ -725,6 +726,11 @@ for(var e=0;e<EPS.length;e++){
   if(mount){ (function(ep){ mount.innerHTML=EPS[ep-1].map(function(p,i){return panelHTML(p,i,ep);}).join(""); })(e+1); }
 }
 })();
+</script>
+<script>
+// アクセスカウンター（ページ表示時に1回だけ送信。参照元も添える）。手元（localhost）での確認は数えない
+if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) fetch("https://script.google.com/macros/s/AKfycbznxYkj5ixnK_pHkGR8LUYhEYdvSYpaiF3x4LaZy964wlu068oak1X1uuIiyqCEtGWF/exec?page=makersjob&ref=" + encodeURIComponent(document.referrer))
+  .catch(() => {});
 </script>
 
 </body>
