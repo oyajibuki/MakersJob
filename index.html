@@ -238,6 +238,27 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 .csay small{display:block;font-size:10px;font-weight:900;color:#D94800;letter-spacing:.03em;margin-bottom:1px}
 .cmono{background:#F6F4EF;color:#111318;border:1.5px solid #111318;padding:6px 8px;font-size:12px;font-weight:500;line-height:1.55;max-width:100%;align-self:flex-start}
 @media(min-width:640px){.cnarr{font-size:13.5px}.csay{font-size:13.5px}.cmono{font-size:13px}.cpanel-text{padding:11px 14px 13px}}
+/* 動画から来た方へ（YouTube「製造業の転職マンガ」10人） */
+.yt-jump{display:block;text-align:center;font-size:14px;font-weight:900;color:var(--ink);background:var(--yellow);border:2.5px solid var(--line);border-radius:8px;box-shadow:4px 4px 0 var(--line);text-decoration:none;padding:11px 12px;margin:0 0 14px}
+.yt-box{border:3px solid var(--line);border-radius:10px;background:var(--soft2);padding:22px 16px 20px;box-shadow:var(--shadow)}
+.yt-box .yt-label{display:inline-block;background:#CC0000;color:#fff;font-size:12px;font-weight:900;padding:3px 10px;border-radius:4px;letter-spacing:.04em}
+.yt-box h2{font-size:clamp(21px,5.8vw,27px);font-weight:900;margin:10px 0 8px}
+.yt-box > p{font-size:14.5px;color:var(--ink2);margin:0 0 16px}
+.yt-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:640px){.yt-grid{grid-template-columns:1fr 1fr 1fr}}
+.yt-card{display:flex;flex-direction:column;background:var(--card);border:2.5px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:3px 3px 0 var(--line)}
+.yt-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.yt-card .yt-body{padding:9px 10px 11px;display:flex;flex-direction:column;gap:3px;flex:1}
+.yt-card .yt-ep{font-size:11.5px;font-weight:900;color:var(--orange-d)}
+.yt-card b{font-size:14px;line-height:1.4}
+.yt-card .yt-job{font-size:12.5px;color:var(--ink2);line-height:1.45}
+.yt-card q{font-size:12.5px;color:var(--muted);line-height:1.45;quotes:"「" "」"}
+.yt-card .yt-go{margin-top:auto;padding-top:6px;font-size:12px;font-weight:900;color:var(--navy)}
+@media (prefers-color-scheme: dark){.yt-card .yt-go{color:var(--yellow)}}
+.yt-card.soon .yt-go{color:var(--muted)}
+.yt-next{margin-top:20px}
+.yt-next .cta{font-size:17px}
+.yt-direct{display:block;text-align:center;font-size:13.5px;font-weight:700;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;padding:12px 4px 0}
 </style>
 </head>
 <body>
@@ -246,6 +267,7 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 
 <header class="hero">
 <div class="wrap">
+<a class="yt-jump" href="#video">▶ YouTube「製造業の転職マンガ」から来た方は、こちら</a>
 <span class="eyebrow">製造業の技術職経験者だけのための転職相談</span>
 <h1>その技術、<br><span class="hl">安く見積もられて</span><br>いないか？</h1>
 <p class="lead">生産技術10年。ラインを止めない工夫も、歩留まりを上げた改善も、自分では「当たり前」だと思っていた。でも、今の会社の評価と給料は、本当に見合っているんだろうか——。</p>
@@ -264,6 +286,31 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 </header>
 
 <main class="wrap">
+
+<!-- 動画から来た方へ：YouTube「製造業の転職マンガ」の10人。第7〜10話は公開後に href と「本編を見る」に差し替える -->
+<section id="video">
+<div class="yt-box">
+<span class="yt-label">▶ YouTube</span>
+<h2>動画「製造業の転職マンガ」から<br>来た方へ</h2>
+<p>動画の10人は、みんな製造業で長く手を動かしてきた人です。<b>自分に近い人はいましたか？</b> 近い人がいたら、下の「対象チェック（3問）」から進んでください。どの話もフィクションで、転職の成功を約束する話ではありません。</p>
+<div class="yt-grid">
+<a class="yt-card" href="https://youtu.be/HCQxEbNXx2U" target="_blank" rel="noopener"><img src="assets/yt/ep1.jpg" alt="第1話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第1話</span><b>高木（49）</b><span class="yt-job">設備保全・生産技術 25年</span><q>工場勤務、ですね？</q><span class="yt-go">本編を見る →</span></div></a>
+<a class="yt-card" href="https://youtu.be/3iImQ3tady4" target="_blank" rel="noopener"><img src="assets/yt/ep2.jpg" alt="第2話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第2話</span><b>田辺（52）</b><span class="yt-job">精密部品の品質管理 28年</span><q>で、何ができるんですか？</q><span class="yt-go">本編を見る →</span></div></a>
+<a class="yt-card" href="https://youtu.be/3hQw_rr_vFw" target="_blank" rel="noopener"><img src="assets/yt/ep3.jpg" alt="第3話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第3話</span><b>石川（55）</b><span class="yt-job">電子部品の実装ライン 30年</span><q>来年3月末をもって、閉鎖します</q><span class="yt-go">本編を見る →</span></div></a>
+<a class="yt-card" href="https://youtu.be/JH5ygOESDcw" target="_blank" rel="noopener"><img src="assets/yt/ep4.jpg" alt="第4話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第4話</span><b>岡田（58）</b><span class="yt-job">精密研削 35年</span><q>お給料は、今の6割ほどを</q><span class="yt-go">本編を見る →</span></div></a>
+<a class="yt-card" href="https://youtu.be/Tc6x59tm7Gk" target="_blank" rel="noopener"><img src="assets/yt/ep5.jpg" alt="第5話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第5話</span><b>吉田（48）</b><span class="yt-job">プレスラインの夜勤班長 20年</span><q>あ、お父さん。……いたんだ</q><span class="yt-go">本編を見る →</span></div></a>
+<a class="yt-card" href="https://youtu.be/pzFEdUUmFoY" target="_blank" rel="noopener"><img src="assets/yt/ep6.jpg" alt="第6話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第6話</span><b>中村（45）</b><span class="yt-job">家電メーカーの生産技術・単身赴任8年</span><q>タイの工場を頼みたい</q><span class="yt-go">本編を見る →</span></div></a>
+<div class="yt-card soon"><img src="assets/yt/ep7.jpg" alt="第7話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第7話</span><b>森下（38）</b><span class="yt-job">自動車工場の期間工 10年</span><q>正社員登用は、見送りとなりました</q><span class="yt-go">12月公開</span></div></div>
+<div class="yt-card soon"><img src="assets/yt/ep8.jpg" alt="第8話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第8話</span><b>桜井（42）</b><span class="yt-job">産業機械の機械設計 15年</span><q>図面のチェックを、お願いできるかな</q><span class="yt-go">12月公開</span></div></div>
+<div class="yt-card soon"><img src="assets/yt/ep9.jpg" alt="第9話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第9話</span><b>坂本（50）</b><span class="yt-job">プレス・板金の町工場の工場長 28年</span><q>生産は、このシステムで管理するので</q><span class="yt-go">12月公開</span></div></div>
+<div class="yt-card soon"><img src="assets/yt/ep10.jpg" alt="第10話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第10話</span><b>長谷川（44）</b><span class="yt-job">樹脂部品の品質保証 18年</span><q>数字、規格の中に入れといてくれ</q><span class="yt-go">12月公開</span></div></div>
+</div>
+<div class="yt-next">
+<a class="cta" href="#check">自分に近い人がいた → 対象チェック（3問）へ<small>製造業の技術職経験者が対象です。タップで答えるだけ</small></a>
+<a class="yt-direct" href="https://px.a8.net/svt/ejp?a8mat=4BEQI0+13W32Y+5B0Y+TRVYQ" rel="sponsored noopener" target="_blank">対象だと分かっている方は、そのまま無料キャリア面談に申し込む →</a>
+</div>
+</div>
+</section>
 
 
 <!-- マンガ詳細版 -->
