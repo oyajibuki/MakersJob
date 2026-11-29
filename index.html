@@ -414,6 +414,13 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 <h3>✓ あなたはメーカーズジョブの対象です</h3>
 <p id="quiz-ok-msg">製造業の技術職経験者向けのサービスなので、話が通じる担当と無料面談ができます。申込後は確認のお電話がかかってきます。その前提で進んでください。</p>
 <a class="cta" href="https://px.a8.net/svt/ejp?a8mat=4BEQI0+13W32Y+5B0Y+TRVYQ" rel="sponsored noopener" target="_blank">無料キャリア面談に申し込む<small>入力は氏名・生年月日・メール・電話の4項目</small></a>
+<!-- ▼ A8「タイズ」承認待ち（2026-11-28 申請）。承認されたらコメントを外し、A8_TIES を広告リンクに替える
+<div class="alt-reg" style="margin-top:14px;padding:12px 14px;border:2px dashed var(--line);border-radius:8px;background:var(--card)">
+<p style="margin:0 0 8px;font-weight:700;font-size:14.5px">電話の面談はまだ早い、という方へ（44歳までの方）</p>
+<p style="margin:0 0 10px;font-size:13.5px;color:var(--ink2)">メーカー転職に特化した「タイズ」なら、まず無料の会員登録だけしておけます。登録後のサービスの流れは、公式ページでご確認ください。</p>
+<a href="A8_TIES" rel="sponsored noopener" target="_blank" style="display:block;text-align:center;font-weight:900;padding:12px;border:2.5px solid var(--line);border-radius:8px;background:var(--navy);color:#fff;text-decoration:none">タイズに無料で会員登録する →</a>
+</div>
+▲ タイズ ここまで -->
 </div>
 <div class="quiz-result" id="quiz-ng">
 <h3>今回は対象外の可能性があります</h3>
@@ -793,6 +800,25 @@ for(var e=0;e<EPS.length;e++){
 // アクセスカウンター（ページ表示時に1回だけ送信。参照元も添える）。手元（localhost）での確認は数えない
 if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) fetch("https://script.google.com/macros/s/AKfycbznxYkj5ixnK_pHkGR8LUYhEYdvSYpaiF3x4LaZy964wlu068oak1X1uuIiyqCEtGWF/exec?page=makersjob&ref=" + encodeURIComponent(document.referrer))
   .catch(() => {});
+</script>
+<script>
+// 計測（2026-11-29 追加）：どの動画から来たか（?v=ep7 など）と、申し込みボタン（A8 リンク）が押されたかを数える。
+// 送るのは「来た元の印」と「押したボタンの場所」だけ。対象チェックの答えは送らない（ページの約束どおり）。
+(function(){
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+  var GAS = "https://script.google.com/macros/s/AKfycbznxYkj5ixnK_pHkGR8LUYhEYdvSYpaiF3x4LaZy964wlu068oak1X1uuIiyqCEtGWF/exec";
+  var send = function(page){ try { fetch(GAS + "?page=" + encodeURIComponent(page) + "&ref=" + encodeURIComponent(document.referrer), {keepalive:true, mode:"no-cors"}).catch(function(){}); } catch(e){} };
+  var clean = function(s){ return String(s || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 20).toLowerCase(); };
+  var v = clean(new URLSearchParams(location.search).get("v"));
+  try { if (v) sessionStorage.setItem("mj_v", v); else v = clean(sessionStorage.getItem("mj_v")); } catch(e){}
+  if (v && new URLSearchParams(location.search).get("v")) send("makersjob-v-" + v);
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest('a[href*="px.a8.net"]');
+    if (!a) return;
+    var where = a.classList.contains("yt-direct") ? "video" : a.closest("#quiz-ok") ? "check" : a.closest(".sticky") ? "sticky" : "page";
+    send("makersjob-cta-" + where + "-" + (v || "none"));
+  }, true);
+})();
 </script>
 
 </body>
