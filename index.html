@@ -239,7 +239,7 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 .cmono{background:#F6F4EF;color:#111318;border:1.5px solid #111318;padding:6px 8px;font-size:12px;font-weight:500;line-height:1.55;max-width:100%;align-self:flex-start}
 @media(min-width:640px){.cnarr{font-size:13.5px}.csay{font-size:13.5px}.cmono{font-size:13px}.cpanel-text{padding:11px 14px 13px}}
 /* 動画から来た方へ（YouTube「製造業の転職マンガ」10人） */
-.yt-jump{display:block;text-align:center;font-size:14px;font-weight:900;color:var(--ink);background:var(--yellow);border:2.5px solid var(--line);border-radius:8px;box-shadow:4px 4px 0 var(--line);text-decoration:none;padding:11px 12px;margin:0 0 14px}
+.yt-jump{display:block;text-align:center;font-size:14px;font-weight:900;color:#12151C;background:var(--yellow);border:2.5px solid var(--line);border-radius:8px;box-shadow:4px 4px 0 var(--line);text-decoration:none;padding:11px 12px;margin:0 0 14px}
 .yt-box{border:3px solid var(--line);border-radius:10px;background:var(--soft2);padding:22px 16px 20px;box-shadow:var(--shadow)}
 .yt-box .yt-label{display:inline-block;background:#CC0000;color:#fff;font-size:12px;font-weight:900;padding:3px 10px;border-radius:4px;letter-spacing:.04em}
 .yt-box h2{font-size:clamp(21px,5.8vw,27px);font-weight:900;margin:10px 0 8px}
@@ -256,9 +256,15 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 .yt-card .yt-go{margin-top:auto;padding-top:6px;font-size:12px;font-weight:900;color:var(--navy)}
 @media (prefers-color-scheme: dark){.yt-card .yt-go{color:var(--yellow)}}
 .yt-card.soon .yt-go{color:var(--muted)}
-.yt-next{margin-top:20px}
+.yt-next{margin-top:16px}
 .yt-next .cta{font-size:17px}
-.yt-direct{display:block;text-align:center;font-size:13.5px;font-weight:700;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;padding:12px 4px 0}
+.yt-direct{display:block;text-align:center;font-size:16px;font-weight:900;color:var(--ink);background:var(--card);border:3px solid var(--line);border-radius:8px;box-shadow:4px 4px 0 var(--line);text-decoration:none;padding:13px 10px;margin-top:14px}
+.yt-direct small{display:block;font-size:12px;font-weight:700;color:var(--ink2);margin-top:2px}
+.yt-who{background:var(--card);border:2.5px solid var(--line);border-radius:8px;padding:13px 14px}
+.yt-who-ep{display:block;font-size:13px;font-weight:900;color:var(--orange-d);margin-bottom:4px}
+.yt-who p{font-size:15.5px;font-weight:700;line-height:1.7;margin:0}
+.yt-fine{font-size:12.5px;color:var(--ink2);margin:12px 0 0}
+.yt-more{font-size:16px;font-weight:900;margin:26px 0 12px}
 </style>
 </head>
 <body>
@@ -287,12 +293,21 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 
 <main class="wrap">
 
-<!-- 動画から来た方へ：YouTube「製造業の転職マンガ」の10人（10話すべて公開済み・12/4 リンク差し替え） -->
+<!-- 動画から来た方へ：?v=epN の話に合わせた一言 → 対象チェック・申し込み → 動画のカード（2026-12-10 並べ替え） -->
 <section id="video">
 <div class="yt-box">
 <span class="yt-label">▶ YouTube</span>
-<h2>動画「製造業の転職マンガ」から<br>来た方へ</h2>
-<p>動画の10人は、みんな製造業で長く手を動かしてきた人です。<b>自分に近い人はいましたか？</b> 近い人がいたら、下の「対象チェック（3問）」から進んでください。どの話もフィクションで、転職の成功を約束する話ではありません。</p>
+<h2>転職マンガの動画から<br>来た方へ</h2>
+<div class="yt-who">
+<span class="yt-who-ep" id="yt-who-ep">あなたに近い人はいましたか？</span>
+<p id="yt-who-msg">動画の主人公は、みんな製造業の仕事で悩んできた人です。自分に近い人がいたら、まず3つの質問で、相談の対象になるかを確かめてみてください。</p>
+</div>
+<div class="yt-next">
+<a class="cta" href="#check">3問で、自分が対象か確かめる<small>タップで答えるだけ。答えは保存・送信されません</small></a>
+<a class="yt-direct" href="https://px.a8.net/svt/ejp?a8mat=4BEQI0+13W32Y+5B0Y+TRVYQ" rel="sponsored noopener" target="_blank">【PR】無料キャリア面談に申し込む<small>メーカーズジョブ公式フォームへ（製造業の技術職経験者が対象）</small></a>
+<p class="yt-fine">申し込むと、確認のお電話がかかってきます。動画はフィクションで、転職の成功を約束する話ではありません。</p>
+</div>
+<h3 class="yt-more">動画を見る（第1〜10話）</h3>
 <div class="yt-grid">
 <a class="yt-card" href="https://youtu.be/HCQxEbNXx2U" target="_blank" rel="noopener"><img src="assets/yt/ep1.jpg" alt="第1話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第1話</span><b>高木（49）</b><span class="yt-job">設備保全・生産技術 25年</span><q>工場勤務、ですね？</q><span class="yt-go">本編を見る →</span></div></a>
 <a class="yt-card" href="https://youtu.be/3iImQ3tady4" target="_blank" rel="noopener"><img src="assets/yt/ep2.jpg" alt="第2話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第2話</span><b>田辺（52）</b><span class="yt-job">精密部品の品質管理 28年</span><q>で、何ができるんですか？</q><span class="yt-go">本編を見る →</span></div></a>
@@ -305,12 +320,59 @@ button.sel-no{background:var(--ink);color:var(--paper)}
 <a class="yt-card" href="https://youtu.be/DoxA323QvRo" target="_blank" rel="noopener"><img src="assets/yt/ep9.jpg" alt="第9話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第9話</span><b>坂本（50）</b><span class="yt-job">プレス・板金の町工場の工場長 28年</span><q>生産は、このシステムで管理するので</q><span class="yt-go">本編を見る →</span></div></a>
 <a class="yt-card" href="https://youtu.be/MUhfMQKhzNQ" target="_blank" rel="noopener"><img src="assets/yt/ep10.jpg" alt="第10話の場面" loading="lazy" width="480" height="270"><div class="yt-body"><span class="yt-ep">第10話</span><b>長谷川（44）</b><span class="yt-job">樹脂部品の品質保証 18年</span><q>数字、規格の中に入れといてくれ</q><span class="yt-go">本編を見る →</span></div></a>
 </div>
-<div class="yt-next">
-<a class="cta" href="#check">自分に近い人がいた → 対象チェック（3問）へ<small>製造業の技術職経験者が対象です。タップで答えるだけ</small></a>
-<a class="yt-direct" href="https://px.a8.net/svt/ejp?a8mat=4BEQI0+13W32Y+5B0Y+TRVYQ" rel="sponsored noopener" target="_blank">対象だと分かっている方は、そのまま無料キャリア面談に申し込む →</a>
-</div>
 </div>
 </section>
+<script>
+// 動画のリンク（?v=ep11、固定コメントは ?v=ep11-c）に合わせて、その話の主人公の一言に替える。印がないときは共通の文のまま
+(function(){
+  var WHO = {
+    1:["高木（49）", "設備保全・生産技術 25年", "止まったラインを直してきた25年を、「工場勤務」の一言で片づけられた高木。あなたの経験も、ひとことでまとめられていませんか？"],
+    2:["田辺（52）", "精密部品の品質管理 28年", "「何ができるんですか？」に答えられなかった田辺。あなたなら、自分の仕事をどう説明しますか？"],
+    3:["石川（55）", "電子部品の実装ライン 30年", "30年通った工場の閉鎖を告げられた石川。職場がなくなる前に、外の話を聞いておくこともできます。"],
+    4:["岡田（58）", "精密研削 35年", "35年の腕に、今の6割の給料を示された岡田。その評価は、会社の外でも同じでしょうか？"],
+    5:["吉田（48）", "プレスラインの夜勤班長 20年", "夜勤を20年続けて、家族とすれ違ってきた吉田。あなたは、この先も今の働き方を続けますか？"],
+    6:["中村（45）", "家電メーカーの生産技術・単身赴任8年", "単身赴任8年の次に、海外の工場を頼まれた中村。あなたの転勤は、あなたが選んだものですか？"],
+    7:["森下（38）", "自動車工場の期間工 10年", "10年の経験を、自分でも「経歴」だと思っていなかった森下。あなたにも、言葉にしていない経験がありませんか？"],
+    8:["桜井（42）", "産業機械の機械設計 15年", "育休から戻ったら、設計ではなく図面のチェックを任された桜井。あなたの15年は、今の席で生かされていますか？"],
+    9:["坂本（50）", "プレス・板金の町工場の工場長 28年", "28年かけて覚えた段取りを、「システムで足ります」と言われた坂本。あなたの頭の中にある経験も、立派な仕事の中身です。"],
+    10:["長谷川（44）", "樹脂部品の品質保証 18年", "検査の数字を書き換えるよう頼まれ、断った長谷川。あなたが守ってきた仕事は、今の会社で大事にされていますか？"],
+    11:["相沢（28）", "回路設計 6年", "6年間、誰かの回路の「清書」をしてきた相沢。直し続けた経験で、回路を読む目は育っていました。あなたはどうですか？"],
+    12:["高野（31）", "組み込みソフト 8年", "古いロボットの「修理番」を8年続けた高野。直してきた経験を、作る仕事に生かしたいと思ったことはありませんか？"],
+    13:["永井（26）", "半導体製造装置のエンジニア 4年", "夜中でも休みの日でも、呼び出しの電話が鳴った永井。「4年しか」ではなく「4年も」現場を見てきた、と考えることもできます。"],
+    14:["桐山（33）", "設備保全 10年", "どの機械も直せるのに、作る側には回れなかった桐山。あなたの工夫は、会社に気づかれていますか？"],
+    15:["川村（24）", "生産技術 入社2年", "現場に行きたいのに、資料づくりばかりだった川村。「せめて3年」と言われて、迷っていませんか？"],
+    16:["松本（23）", "品質保証 入社1年目", "「1年で辞めるのは根性がない」と言われた松本。「何が嫌か」より「どこへ行きたいか」を、言葉にしてみませんか？"],
+    17:["青木（27）", "評価エンジニア 5年目", "「青木なら、できるだろ」と仕事が集まり、朝起きられなくなった青木。今つらい方は、転職を考えるより先に、休むことと、医師や身近な人への相談を優先してください。"],
+    18:["久保（30）", "工場向けシステムのSE 7年", "画面の向こうから、工場を見てきた久保。ものづくりの側へ行きたい気持ちを、しまったままにしていませんか？"],
+    19:["西岡（31）", "樹脂の成形技術 8年", "どこに使われるかも知らされずに、部品を作ってきた西岡。あなたの技術を、どんな製品に生かしたいですか？"],
+    20:["早川（28）", "工業用樹脂の品質検査 6年", "検査室で、毎日数字を見てきた早川。調べてきた経験を、作る仕事に生かしたいと思ったことはありませんか？"],
+    21:["藤井（41）", "組立ライン・治具の改善 15年", "「工場上がりに設計は無理」と言われた藤井。現場を知っているから気づけることが、あなたにもありませんか？"],
+    22:["小野寺（29）", "期間工 4年目", "「期間工に正社員の席はない」と言われた小野寺。立場は会社が決めても、身につけた力はあなたのものです。"],
+    23:["宮本（28）", "生産技術 5年 → 営業 半年", "合わない会社を、半年で辞めた宮本。あなたは「何が合わないのか」を、言葉にできますか？"],
+    24:["大塚（52）", "塗装ライン 30年", "「もっと早く知りたかった」と言った大塚。辞めるかどうかを決める前に、外の話だけ聞いてみることもできます。"],
+    25:["堀（61）", "金型の保全 35年", "堀がいなくなって半年後、工場のラインは止まりました。あなたが毎日防いでいるトラブルを、会社は知っていますか？"],
+    26:["中村（44）", "品質管理 20年", "「品質なんて誰でもできる」と言われた中村。あなたの20年は、今の職場で正しく見られていますか？"],
+    27:["坂口（53）", "電機メーカーの組立工場 課長", "残るか、辞めるかを決められずにいた坂口。肩書きではなく「できること」で、自分を説明できますか？"],
+    28:["青山（23）", "総務から、工場に近い仕事へ", "辞める前に、「合うこと」と「合わないこと」を紙に書いた青山。あなたの紙には、何が並びますか？"],
+    29:["吉川（48）", "自動車の整備士 25年", "「その年で未経験？」と面接で笑われた吉川。仕事の名前が違うだけで、あなたの経験が生きる場所があるかもしれません。"],
+    30:["尾崎と森（45）", "工作機械メーカーの同期", "辞めた尾崎と、残った森。辞めても残っても、自分の仕事を会社の外から見る物差しは役に立ちます。"]
+  };
+  var m = /^ep(\d{1,2})(?:-c)?$/i.exec(new URLSearchParams(location.search).get("v") || "");
+  var w = m && WHO[+m[1]];
+  if (!w) return;
+  document.getElementById("yt-who-ep").textContent = "第" + (+m[1]) + "話　" + w[0] + "｜" + w[1];
+  document.getElementById("yt-who-msg").textContent = w[2];
+})();
+// 動画のリンク（…#video）で来たときは、上から流さずに、すぐこの場所を出す。画像の読み込みで位置がずれたら、触られていなければもう一度だけ合わせる
+(function(){
+  if (location.hash !== "#video") return;
+  var root = document.documentElement, box = document.getElementById("video"), touched = false;
+  var jump = function(){ if (touched) return; root.style.scrollBehavior = "auto"; box.scrollIntoView(); };
+  ["wheel","touchstart","keydown","mousedown"].forEach(function(n){ window.addEventListener(n, function(){ touched = true; }, {once:true, passive:true}); });
+  jump();
+  window.addEventListener("load", function(){ jump(); setTimeout(function(){ jump(); root.style.scrollBehavior = ""; }, 100); });
+})();
+</script>
 
 
 <!-- マンガ詳細版 -->
